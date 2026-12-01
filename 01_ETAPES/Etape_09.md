@@ -32,3 +32,10 @@ Test: arme équipée visible et paramètres lus.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer une Resource WeaponData (le script weapon_base.gd est un prototype Resource) et sauvegarder une ressource .tres pour chaque arme. Paramètres: nom, bonus dégâts, portée, cooldown, type/visuel. Liste: katana, épée, marteau, lance, bâton, faux, arc énergétique, blaster, dagues doubles, épée énergétique. Ne pas modifier le gameplay avant que le prototype d'équipement soit fonctionnel. Test: charger et afficher les propriétés.
+
+## Vérification
+Sauvegarder la scène et la ressource; tester avec Run Current Scene et contrôler le panneau Debugger. Documenter les anomalies dans 05_TESTS/BUGS.md.
