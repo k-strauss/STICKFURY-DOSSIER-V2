@@ -32,3 +32,10 @@ Test: déplacements, saut, sol et limites vérifiés.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Dans fighter_base.gd, la base lit move_left/right, jump et block; dans Input Map, vérifier que les actions sont définies. Ajouter un sol test: Node2D, StaticBody2D nommé Floor, CollisionShape2D rectangle long placé sous combattant. Ajouter une scène FighterBase; Run Current Scene. Vérifier gravité, sol, saut, directions et garde. Le prototype ne comprend pas encore les animations ni un contrôle joueur 2 complet.
+
+## Test à effectuer
+Lancer la scène test; reproduire plusieurs fois le cas nominal et les cas limites; noter les erreurs dans 05_TESTS/BUGS.md; sauvegarder après correction.
