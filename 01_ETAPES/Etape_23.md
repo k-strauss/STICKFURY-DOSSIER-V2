@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Tournoi: liste participants et bracket simple; avancer le gagnant vers prochain match. Survie: compteur et difficulté progressive entre combats. Boss: phases conditionnées à health thresholds, patterns télégraphiés et reset. Séparer chaque mode en script/scène dédiée. Test: toutes transitions, défaite, victoire, reprise et menu; empêcher boucle ou scène bloquée.
+
+## Validation
+Tester ce système en isolation puis dans le match; vérifier signaux, transitions et réinitialisation; noter bugs.
