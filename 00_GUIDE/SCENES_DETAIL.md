@@ -16,3 +16,7 @@ ArenaBase: Node2D; Background; Stage (StaticBody2D + CollisionShape2D); Limits; 
 HUD: CanvasLayer; barres, labels et timer. Pause/results overlays peuvent être des Control séparés instanciés selon besoin.
 
 Ces structures sont une cible de conception. Ajuster les nodes aux scripts utilisés, puis tester chaque scène isolément.
+
+
+## Schémas associés
+Consulter `SCHEMAS_ARBORESCENCE.md` pour le plan des dossiers, `SCHEMAS_SCENES.md` pour les arbres de nœuds de chaque scène, `SCHEMA_COMBAT.md` pour le flux de combat et `SCHEMA_NAVIGATION.md` pour les transitions entre écrans.
