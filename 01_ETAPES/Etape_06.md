@@ -32,3 +32,10 @@ Test: scène instanciée; collision et position visibles.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer FighterBase.tscn: Scene > New Scene; racine CharacterBody2D renommée FighterBase. Ajouter Sprite2D et CollisionShape2D. Dans CollisionShape2D, Shape > New CapsuleShape2D ou RectangleShape2D; ajuster hauteur/largeur autour du placeholder. Ajouter Hurtbox (Area2D) avec CollisionShape2D et configurer layers/masks distincts. Copier 04_CODE/fighters/fighter_base.gd dans scripts/fighters/fighter_base.gd et attacher au root. Le script prototype suppose les actions Input Map du guide. Pour tester: instancier dans une scène test avec sol StaticBody2D, puis Run Current Scene.
+
+## Vérification
+Sauvegarder la scène et la ressource; tester avec Run Current Scene et contrôler le panneau Debugger. Documenter les anomalies dans 05_TESTS/BUGS.md.
