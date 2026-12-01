@@ -1,0 +1,2 @@
+# Definition of Done
+Projet ouvrable sans erreurs; scripts et scènes liés; commandes testées; combat/KO/rounds; modes testés; sauvegarde rechargée; menus navigables; audio réglable; licences recensées; test clavier/manette; export test démarre; bugs bloquants résolus; README clair.
