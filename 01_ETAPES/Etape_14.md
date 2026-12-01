@@ -32,3 +32,10 @@ Test: dégâts, garde, remise à zéro combo, KO cohérents.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Ajouter une fonction apply_damage sur Fighter; vérifier blocage, health minimum 0 et KO. Connecter hitbox confirmée au DamageSystem. ComboSystem peut être ajouté comme node et attaché avec combo_system.gd; tester register_hit et timeout. Définir règles: dégâts de garde réduits, stun/recul, reset combo si fenêtre expirée. Test: une attaque ne frappe pas plusieurs fois sans intention; KO n'est pas réactivé par dégâts.
+
+## Test à effectuer
+Lancer la scène test; reproduire plusieurs fois le cas nominal et les cas limites; noter les erreurs dans 05_TESTS/BUGS.md; sauvegarder après correction.
