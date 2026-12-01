@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Installer export templates correspondant exactement à la version Godot; Editor > Manage Export Templates. Project > Export; ajouter preset desktop; régler icône, nom, architecture et fichiers; Export Project; exécuter le build sur machine cible. Android: SDK/JDK compatibles, preset, signature, permissions et test appareil. Vérifier licences, captures, readme et sauvegardes avant publication.
+
+## Validation finale de l'étape
+Tester le résultat sur une build ou scène de test; conserver une copie; noter la date et les anomalies dans le suivi.
