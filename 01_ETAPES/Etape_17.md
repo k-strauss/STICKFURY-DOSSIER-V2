@@ -32,3 +32,10 @@ Test: interaction fonctionne, reset après round.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Décider si l'arène aura hazards/plateformes. Pour prototype: créer une zone Area2D avec collision et signal; script local applique un effet défini, reset à chaque round. Ne pas ajouter de hazard avant que le combat standard soit fiable. Tester zone avec un personnage, vérifier activation unique, sortie et reset.
+
+## Validation
+Run la scène de test; inspecter collision, références, propriétés et erreurs; faire une sauvegarde et consigner les bugs.
