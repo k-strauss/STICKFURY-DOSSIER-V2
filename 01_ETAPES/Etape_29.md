@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Utiliser profiler Godot (Debugger/Profiler); noter FPS, temps frame et mémoire sur matériel de référence. Simplifier particules, textures, sons, collisions si nécessaire. Ajuster portée, cooldown, dégâts, récupération, garde, dash et bot; effectuer tests comparatifs; documenter les valeurs finales et les raisons.
+
+## Validation finale de l'étape
+Tester le résultat sur une build ou scène de test; conserver une copie; noter la date et les anomalies dans le suivi.
