@@ -1,0 +1,2 @@
+# Ordre de construction et validation
+Phase 1 : projet, actions Input Map, scène test, déplacement et collisions. Phase 2 : hitbox/hurtbox, attaques, santé, garde, KO et rounds. Phase 3 : HUD, pause, résultat et reset. Phase 4 : bot et entraînement. Phase 5 : choix fighters, arènes et quick match. Phase 6 : duel local, tournoi, survie, boss. Phase 7 : progression, déblocages, skins, audio, menus/options. Phase 8 : art/audio final, test, optimisation, export. Ne passer à la phase suivante qu'après validation de la précédente.
