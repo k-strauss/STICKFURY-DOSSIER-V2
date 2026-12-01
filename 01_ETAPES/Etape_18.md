@@ -32,3 +32,10 @@ Test: effets ne masquent ni combattants ni HUD.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Assembler Background, Midground et Foreground avec Sprite2D ou Parallax2D selon besoins; placer en ordre de profondeur; préserver zone de combat dégagée; limiter effets de particules et éclairage pour performance. Importer ressources et consigner licences. Tester lisibilité à taille réelle et fenêtres différentes.
+
+## Validation
+Run la scène de test; inspecter collision, références, propriétés et erreurs; faire une sauvegarde et consigner les bugs.
