@@ -32,3 +32,10 @@ Test: sélection de données change stats affichées.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer un dossier par combattant dans data/fighters ou scenes/fighters. Utiliser une fiche de données (Resource, JSON ou dictionnaire) avec id, nom, santé, vitesse, dégâts, capacité, portrait, sprites et description. Définir profils distincts, mais commencer par 2 prototypes (Blaze/Pulse) pour valider l'architecture. Ensuite créer les 12 fiches. Test: afficher nom et valeurs d'une fiche à l'écran ou dans debug.
+
+## Vérification
+Sauvegarder la scène et la ressource; tester avec Run Current Scene et contrôler le panneau Debugger. Documenter les anomalies dans 05_TESTS/BUGS.md.
