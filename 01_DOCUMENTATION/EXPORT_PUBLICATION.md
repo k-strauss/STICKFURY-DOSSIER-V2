@@ -1,0 +1,2 @@
+# Export
+Configurer projet et icône; installer les templates correspondant à Godot; exporter build test; vérifier input, résolution, sauvegarde, audio, performances. Pour Android, SDK/JDK compatibles, signature, commandes tactiles. Ne jamais publier les clés privées.
