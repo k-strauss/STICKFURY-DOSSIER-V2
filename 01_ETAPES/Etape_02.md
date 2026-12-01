@@ -32,3 +32,10 @@ Test: projet vide ouvert; sauvegarder.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Dans le Project Manager, cliquer New Project. Project Name: STICKFURY; choisir le chemin de dossier, renderer Compatibility pour prototype 2D et Create & Edit. Dans l'éditeur, Project > Project Settings > Application > Config > Name: STICKFURY. Régler la taille viewport (exemple 1280x720) dans Display/Window; choisir mode fenêtre au début. Cliquer Ctrl+S pour sauvegarder les scènes. Les noms exacts des rubriques peuvent varier légèrement selon version.
+
+## Contrôle de fin
+Confirmer le résultat, sauvegarder et noter la version Godot. Si un écran diffère, rechercher le nom de la rubrique dans Project Settings ou la documentation correspondant à la version installée.
