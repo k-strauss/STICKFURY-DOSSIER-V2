@@ -56,3 +56,10 @@ Ces compléments détaillent le contenu envisagé, l'ordre d'intégration, la pl
 - Registre : `03_ASSETS/REGISTRE_ASSETS_TEMPLATE.md`
 
 **Statut honnête :** le dossier décrit et fournit des prototypes de nombreux systèmes, mais les scènes doivent être assemblées dans Godot, les scripts validés ensemble, les assets réalisés/ajoutés, puis tests et exports effectués. Le dépôt ne contient pas encore un jeu assemblé et certifié jouable.
+
+
+## Schémas visuels (nouveau)
+- Arborescence du projet : `00_GUIDE/SCHEMAS_ARBORESCENCE.md`
+- Arbres détaillés des scènes Godot : `00_GUIDE/SCHEMAS_SCENES.md`
+- Flux logique du combat : `00_GUIDE/SCHEMA_COMBAT.md`
+- Navigation entre écrans : `00_GUIDE/SCHEMA_NAVIGATION.md`
