@@ -1,17 +1,15 @@
 extends Node
-
-@export var attack_damage: int = 12
-@export var attack_cooldown: float = 0.35
-var ready_to_attack: bool = true
-
-func attempt_attack(target: Node) -> void:
-    if not ready_to_attack:
-        return
-    ready_to_attack = false
-    if target and target.has_method("apply_damage"):
-        target.apply_damage(attack_damage)
-    await get_tree().create_timer(attack_cooldown).timeout
-    ready_to_attack = true
-
-# Prototype only: replace direct target passing with timed Area2D hitboxes,
-# animation events and collision filtering in the combat integration step.
+class_name AttackController
+signal attack_started
+@export var cooldown:=0.35
+@export var attack_damage:=12
+@export var hitbox: Hitbox
+var ready_attack:=true
+func attack() -> void:
+ if not ready_attack: return
+ ready_attack=false; attack_started.emit()
+ if hitbox: hitbox.damage=attack_damage; hitbox.set_active(true)
+ await get_tree().create_timer(0.12).timeout
+ if hitbox: hitbox.set_active(false)
+ await get_tree().create_timer(maxf(0.0,cooldown-0.12)).timeout
+ ready_attack=true
