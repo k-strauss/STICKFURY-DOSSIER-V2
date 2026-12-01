@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Créer données skin (nom, sprites/colours, déblocage, miniature); interface aperçu; sélection persistante dans save. Ne modifier ni vitesse ni dégâts avec les skins sauf mode explicitement conçu. Test: changement d'apparence, sauvegarde et retour au personnage de base.
+
+## Validation finale de l'étape
+Tester le résultat sur une build ou scène de test; conserver une copie; noter la date et les anomalies dans le suivi.
