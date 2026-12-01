@@ -32,3 +32,10 @@ Test: message de démarrage ou variables centrales accessibles.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer une scène de test Node; nommer le node racine GameManagerTest; enregistrer scenes/main/GameManagerTest.tscn. Créer scripts/core/game_manager.gd dans le projet à partir de 04_CODE/core/game_manager.gd, puis sélectionner racine, Attach Script et choisir le script existant. Vérifier que le script s'attache sans erreur. Pour Autoload: Project > Project Settings > Globals/Autoload, sélectionner le script ou scène, donner le nom GameManager et ajouter; n'utiliser cette méthode que si la scène/script est conçu comme singleton. Test: afficher un signal ou inspecter current_mode/round_number.
+
+## Contrôle de fin
+Confirmer le résultat, sauvegarder et noter la version Godot. Si un écran diffère, rechercher le nom de la rubrique dans Project Settings ou la documentation correspondant à la version installée.
