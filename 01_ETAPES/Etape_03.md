@@ -32,3 +32,10 @@ Test: dossiers présents; aucun doublon de nom.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Dans le FileSystem, clic droit res:// > Create Folder. Créer les dossiers scenes puis main/menu/fighters/arenas/ui/modes; scripts puis core/fighters/combat/weapons/abilities/arenas/bots/modes/ui/progression/save/audio; assets puis fighters/animations/arenas/weapons/effects/audio/ui/fonts; data/fighters/weapons/arenas; tests. Créer un dossier à la fois et vérifier les chemins. Cette arborescence est celle du projet Godot, pas celle du dépôt documentaire.
+
+## Contrôle de fin
+Confirmer le résultat, sauvegarder et noter la version Godot. Si un écran diffère, rechercher le nom de la rubrique dans Project Settings ou la documentation correspondant à la version installée.
