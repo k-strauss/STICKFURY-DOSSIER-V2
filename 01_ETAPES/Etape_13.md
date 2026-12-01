@@ -32,3 +32,10 @@ Test: hitbox inactive hors fenêtre; touche une cible, pas soi-même.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Dans scène fighter, ajouter AttackHitbox (Area2D) avec CollisionShape2D, initialement désactivée; ajouter Hurtbox (Area2D) distincte. Configurer collision layer/mask pour que hitbox détecte hurtbox adversaire, pas son propre combattant. Définir fenêtre active dans animation via AnimationPlayer/Animation events ou timer; à la fin désactiver. Lors du signal area_entered, filtrer cible et appliquer une seule fois par attaque. Le prototype AttackController actuel accepte une cible directe et ne remplace pas ce système.
+
+## Test à effectuer
+Lancer la scène test; reproduire plusieurs fois le cas nominal et les cas limites; noter les erreurs dans 05_TESTS/BUGS.md; sauvegarder après correction.
