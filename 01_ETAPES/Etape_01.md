@@ -32,3 +32,10 @@ Test: Godot démarre et un projet test s'ouvre.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Télécharger Godot 4.x stable depuis le site officiel et choisir la version adaptée au système. Sur Windows, lancer l'exécutable; sur Linux, extraire et exécuter; ne pas télécharger depuis des sites tiers. Créer un dossier de travail accessible, par exemple Documents/STICKFURY. Télécharger Piskel, Pixelorama ou LibreSprite seulement si nécessaire. Avant de commencer, noter la version Godot dans le journal. Prévoir sauvegarde Git et au moins un dossier de sauvegarde hors du projet.
+
+## Contrôle de fin
+Confirmer le résultat, sauvegarder et noter la version Godot. Si un écran diffère, rechercher le nom de la rubrique dans Project Settings ou la documentation correspondant à la version installée.
