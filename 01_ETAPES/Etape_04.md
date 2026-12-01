@@ -32,3 +32,10 @@ Test: actions sont listées dans le document de configuration.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Project > Project Settings > Input Map. Ajouter les actions du fichier CONFIGURATION_INPUTS.md et assigner les événements clavier via Add Event. Vérifier les noms en minuscules et underscores. Enregistrer les conventions de scènes/nodes/scripts dans CONVENTIONS.md. Ne pas utiliser un nom d'action dans le script qui n'a pas été créé dans Input Map. Tester chaque action dans un petit script temporaire avant gameplay.
+
+## Contrôle de fin
+Confirmer le résultat, sauvegarder et noter la version Godot. Si un écran diffère, rechercher le nom de la rubrique dans Project Settings ou la documentation correspondant à la version installée.
