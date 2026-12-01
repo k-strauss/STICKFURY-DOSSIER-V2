@@ -32,3 +32,10 @@ Test: capacité déclenche une fois, cooldown bloque répétition.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer AbilityController (Node) dans le combattant ou un système dédié. Copier abilities/ability_controller.gd; l'attacher au node. Connecter une action ability via Input Map et appeler activate; créer un effet placeholder; définir cooldown_seconds dans Inspector. Le script prototype ne crée pas de VFX ni de dégâts: ces comportements devront être ajoutés au système de combat. Test: cooldown bloque l'activation répétée.
+
+## Vérification
+Sauvegarder la scène et la ressource; tester avec Run Current Scene et contrôler le panneau Debugger. Documenter les anomalies dans 05_TESTS/BUGS.md.
