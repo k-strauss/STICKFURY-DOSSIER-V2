@@ -32,3 +32,10 @@ Test: super seulement avec énergie; consommation une seule fois.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Ajouter variable énergie (0–100), gain lors de hits ou temps selon design; action super dédiée dans Input Map. Au seuil, consommer l'énergie une fois, lancer animation et VFX; désactiver contrôles pendant la phase si nécessaire. Définir dégâts et limites; ne pas laisser la super contourner les règles de collision ou de KO. Test: insuffisant = aucun déclenchement; seuil atteint = activation, consommation et cooldown/reset.
+
+## Test à effectuer
+Lancer la scène test; reproduire plusieurs fois le cas nominal et les cas limites; noter les erreurs dans 05_TESTS/BUGS.md; sauvegarder après correction.
