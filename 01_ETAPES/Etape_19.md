@@ -32,3 +32,10 @@ Test: effets/musique, volumes, mute, absence de clipping.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer AudioManager Node; AudioStreamPlayer pour musique et effets globaux; AudioStreamPlayer2D pour sons positionnels. Importer SFX sous assets/audio; assigner streams via Inspector; utiliser bus Audio (Master, Music, SFX) dans Audio. Connecter mute/volume UI plus tard. Test: son, pause, volume et absence de saturation.
+
+## Validation
+Run la scène de test; inspecter collision, références, propriétés et erreurs; faire une sauvegarde et consigner les bugs.
