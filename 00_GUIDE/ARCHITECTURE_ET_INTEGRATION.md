@@ -1,0 +1,2 @@
+# Architecture
+Ordre : Input Map → GameManager → Fighter/Arena → contrôles → animations → hitbox/hurtbox → combat/rounds → bot → modes → menu/HUD → progression/sauvegarde → assets → tests → export. Lier références et signaux dans l'éditeur et tester à chaque étape.
