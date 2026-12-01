@@ -1,0 +1,2 @@
+# Modes de jeu
+Combat rapide : choix fighters/arène, rounds, résultat/XP. Entraînement : bot passif, reset, combo et dégâts affichés. Duel local : commandes P1/P2 remappables. Tournoi : bracket et manches. Survie : vagues croissantes, score, fin au KO. Boss : phases lisibles, attaques télégraphiées, récompense. Tous les modes doivent permettre pause, quitter et rejouer.
