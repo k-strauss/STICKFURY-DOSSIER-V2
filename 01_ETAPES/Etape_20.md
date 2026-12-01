@@ -32,3 +32,10 @@ Test: bot suit, attaque, se défend et n'exécute pas plusieurs états simultan�
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer BotController Node dans scène bot; copier scripts/bots/bot_controller.gd. Assign target et fighter dans Inspector (NodePath ou references). Ce prototype approche la cible, il ne gère pas encore attaque/garde ni machine à états complète. Construire états Idle, Approach, Attack, Defend, Recover; transitions avec distance, timers et conditions; test: bot ne se bloque pas dans une boucle et ses actions respectent cooldowns.
+
+## Validation
+Run la scène de test; inspecter collision, références, propriétés et erreurs; faire une sauvegarde et consigner les bugs.
