@@ -1,0 +1,2 @@
+# Débogage
+1. Reproduire précisément. 2. Lire l'erreur Output/Debugger. 3. Vérifier chemins, noms, signals, Inspector et Input Map. 4. Tester scène minimale. 5. Corriger un problème à la fois. 6. Relancer et noter. Attention aux class_name doublées dans les scripts.
