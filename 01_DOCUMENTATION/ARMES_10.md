@@ -1,0 +1,2 @@
+# 10 armes
+Katana, épée, marteau, lance, bâton, faux, arc énergétique, blaster, dagues doubles, épée énergétique. Chaque arme requiert sprite, animation, ressource, portée, dégâts, cooldown, son et test d'équilibrage.
