@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Suivre PLAN_TESTS.md. Tester tous les modes, inputs, collisions, KO, pause, transitions, sauvegarde, UI, audio et scènes; tester clavier et manette. Reproduire chaque bug; inscrire ID, étapes, priorité; corriger P1/P2 avant P3/P4; retester régression après correction.
+
+## Validation finale de l'étape
+Tester le résultat sur une build ou scène de test; conserver une copie; noter la date et les anomalies dans le suivi.
