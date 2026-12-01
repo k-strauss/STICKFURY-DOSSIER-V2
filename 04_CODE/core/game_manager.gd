@@ -1,15 +1,12 @@
 extends Node
-
 signal match_started
-signal match_finished(winner_id)
-
-var current_mode: String = "quick"
-var round_number: int = 1
-
-func start_match(mode: String = "quick") -> void:
-    current_mode = mode
-    round_number = 1
-    match_started.emit()
-
-func finish_match(winner_id: int) -> void:
-    match_finished.emit(winner_id)
+signal match_finished(winner)
+var selected_mode := "quick"
+var fighters: Array[Node]=[]
+var match_active:=false
+func start_match(scene: PackedScene) -> void:
+ if not scene: push_error("Scene de combat non assignée"); return
+ get_tree().change_scene_to_packed(scene)
+ match_active=true; match_started.emit()
+func finish_match(winner: Node) -> void:
+ match_active=false; match_finished.emit(winner)
