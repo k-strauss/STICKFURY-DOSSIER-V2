@@ -1,0 +1,2 @@
+# Animations
+Par combattant : idle, run, jump, fall, attaque légère, attaque lourde, block, hit, KO, victory, dash et ability. Frames suggérées 3–10 selon mouvement. Sprite sheets transparents, tailles uniformes, pivots alignés et noms cohérents.
