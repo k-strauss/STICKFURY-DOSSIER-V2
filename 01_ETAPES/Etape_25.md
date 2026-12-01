@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Créer HUD.tscn root CanvasLayer; Control; HealthBar (ProgressBar), EnergyBar, labels fighters, timer/round; régler min/max; relier aux signaux des fighters. Créer PauseOverlay Control (Resume, Options, Quit to Menu) et ResultsPanel (Winner, Rematch, Menu). Utiliser process_mode pour overlay en pause si nécessaire. Test: bars synchronisées, pause bloque gameplay, reprise, rematch.
+
+## Validation
+Tester ce système en isolation puis dans le match; vérifier signaux, transitions et réinitialisation; noter bugs.
