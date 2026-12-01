@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Créer MenuMain.tscn root Control; MarginContainer puis VBoxContainer; Label titre; Buttons Play, Modes, Fighters, Options, Quit. Ajuster anchors/spacing dans Inspector; connect signals pressed via Node > Signals ou code. Les boutons ouvrent scènes/panneaux. Utiliser Theme pour style commun. Test: clavier, focus, boutons et résolution.
+
+## Validation
+Tester ce système en isolation puis dans le match; vérifier signaux, transitions et réinitialisation; noter bugs.
