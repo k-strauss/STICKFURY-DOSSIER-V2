@@ -1,7 +1,10 @@
 extends Node
-@export var music_player: AudioStreamPlayer
-@export var sfx_player: AudioStreamPlayer
+class_name AudioManager
+@export var music: AudioStreamPlayer
+@export var effects: AudioStreamPlayer
 func play_music(stream: AudioStream) -> void:
-	if music_player: music_player.stream=stream; music_player.play()
-func play_sfx(stream: AudioStream) -> void:
-	if sfx_player: sfx_player.stream=stream; sfx_player.play()
+ if music: music.stream=stream; music.play()
+func play_effect(stream: AudioStream) -> void:
+ if effects: effects.stream=stream; effects.play()
+func stop_music() -> void:
+ if music: music.stop()
