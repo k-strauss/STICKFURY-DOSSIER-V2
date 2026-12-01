@@ -1,0 +1,13 @@
+# Checklist d'intégration Godot
+- [ ] Créer projet 2D et vérifier renderer.
+- [ ] Définir résolution, étirement et mode fenêtre.
+- [ ] Ajouter actions Input Map P1/P2.
+- [ ] Créer FighterBase scène et collision.
+- [ ] Créer arène test et sol.
+- [ ] Instancier deux fighters.
+- [ ] Relier AttackController/Hitbox.
+- [ ] Connecter health_changed et knocked_out au HUD/round manager.
+- [ ] Tester hit, garde, KO et reset.
+- [ ] Ajouter bot puis modes, menus, save.
+- [ ] Tester sauvegarde et export.
+- [ ] Documenter les erreurs restantes.
