@@ -1,0 +1,2 @@
+# Production assets
+Priorités : silhouettes/animations; combattants/armes; arène test; UI; VFX; audio; arènes; portraits/skins. Ressources : Kenney, OpenGameArt, itch.io/free, Piskel, Pixelorama, Photopea. Vérifier licence et attribution.
