@@ -1,0 +1,2 @@
+# Matrice de tests
+Tester lancement, sélection, déplacements, attaques, garde, KO, duel local, bot, sauvegarde, volume, pause, export PC et mobile. Documenter version, étapes reproductibles, logs, résultat et corrections.
