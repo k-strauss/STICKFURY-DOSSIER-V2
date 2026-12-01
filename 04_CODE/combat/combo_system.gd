@@ -1,20 +1,14 @@
 extends Node
-
-var combo_count: int = 0
-var reset_delay: float = 1.0
-var timer: Timer
-
-func _ready() -> void:
-    timer = Timer.new()
-    timer.one_shot = true
-    timer.wait_time = reset_delay
-    timer.timeout.connect(reset_combo)
-    add_child(timer)
-
+class_name ComboSystem
+signal combo_updated(count: int)
+@export var reset_seconds:=1.4
+var count:=0
+var remaining:=0.0
+func _process(delta: float) -> void:
+ if count>0:
+  remaining-=delta
+  if remaining<=0: reset()
 func register_hit() -> int:
-    combo_count += 1
-    timer.start()
-    return combo_count
-
-func reset_combo() -> void:
-    combo_count = 0
+ count+=1; remaining=reset_seconds; combo_updated.emit(count); return count
+func reset() -> void:
+ count=0; remaining=0; combo_updated.emit(0)
