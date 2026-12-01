@@ -1,0 +1,2 @@
+# Input Map
+P1 suggéré : p1_left=A, p1_right=D, p1_jump=W, p1_attack=J, p1_heavy=K, p1_block=L, p1_dash=I, p1_special=U. P2 : p2_left=←, p2_right=→, p2_jump=↑, p2_attack=1, p2_heavy=2, p2_block=3, p2_dash=0, p2_special=9. Créer chaque action dans Input Map, vérifier conflit clavier et tester. Les scripts ne peuvent utiliser une action avant sa création.
