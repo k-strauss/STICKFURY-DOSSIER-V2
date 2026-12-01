@@ -1,5 +1,6 @@
 extends Node
-
-func deal_damage(target: Node, amount: int) -> void:
-    if target and target.has_method("apply_damage"):
-        target.apply_damage(amount)
+class_name DamageSystem
+static func apply_damage(target: Node, amount: int, knockback: float, source_position: Vector2) -> bool:
+ if not target or not target.has_method("receive_hit"): return false
+ target.receive_hit(amount,knockback,source_position)
+ return true
