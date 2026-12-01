@@ -32,3 +32,10 @@ Test: dash ne peut pas être spam et conserve contrôle.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer action dash dans Input Map. Ajouter un timer/cooldown dans le contrôleur de mouvement ou un script MobilityController dédié. Au déclenchement, déplacer dans la direction du facing avec durée courte; empêcher double activation; éviter de modifier directement position au-delà des limites. Ajouter animation et effet seulement après validation du déplacement. Test: dash au sol et en l'air si autorisé; timer réinitialisé; pas de mouvement perpétuel.
+
+## Test à effectuer
+Lancer la scène test; reproduire plusieurs fois le cas nominal et les cas limites; noter les erreurs dans 05_TESTS/BUGS.md; sauvegarder après correction.
