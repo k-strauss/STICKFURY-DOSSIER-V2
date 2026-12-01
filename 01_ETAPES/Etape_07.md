@@ -32,3 +32,10 @@ Test: chaque animation joue et ne contient pas de frame manquante.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Si sprite sheet: sélectionner AnimatedSprite2D, propriété SpriteFrames > New SpriteFrames, ouvrir panneau frames; créer animations idle/run/attack/hurt/block/jump/KO et importer frames par animation. Régler FPS, loop uniquement pour idle/run. Si placeholders, créer poses simples temporairement. Ne pas déclencher toutes les animations simultanément; le script de combat devra choisir les animations. Tester chacune avec preview.
+
+## Vérification
+Sauvegarder la scène et la ressource; tester avec Run Current Scene et contrôler le panneau Debugger. Documenter les anomalies dans 05_TESTS/BUGS.md.
