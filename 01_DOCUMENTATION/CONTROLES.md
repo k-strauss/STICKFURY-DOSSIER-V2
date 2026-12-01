@@ -1,0 +1,2 @@
+# Contrôles
+P1 et P2 : gauche/droite pour déplacement, saut, attaque rapide, attaque forte, garde, dash et capacité. Les touches détaillées sont définies dans Input Map. Le mapping par défaut est une proposition; ajouter écran de remappage et commandes tactiles lors de la phase Android.
