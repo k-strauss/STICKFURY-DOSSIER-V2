@@ -32,3 +32,10 @@ Test: joueurs restent visibles; collisions sol.
 - [ ] Test de l'étape effectué
 - [ ] Bug éventuel consigné
 - [ ] Étape validée
+
+
+## Guide détaillé complémentaire
+Créer ArenaBase.tscn racine Node2D; Background Sprite2D; Floor StaticBody2D et CollisionShape2D rectangle; Limits/WallLeft et WallRight avec StaticBody2D/shape; Camera2D. Faire un fond placeholder; dimensionner floor et murs pour la zone de combat. Copier camera_controller.gd dans scripts/arenas et attacher uniquement si follow_target est assigné. Test: combattants sur sol, murs, caméra.
+
+## Validation
+Run la scène de test; inspecter collision, références, propriétés et erreurs; faire une sauvegarde et consigner les bugs.
