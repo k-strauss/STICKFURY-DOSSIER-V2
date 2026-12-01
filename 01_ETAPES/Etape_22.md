@@ -28,3 +28,10 @@ Vérifier chemins, types de nodes, scripts, collisions et actions; lire l'erreur
 - [ ] Test
 - [ ] Bugs consignés
 - [ ] Validation
+
+
+## Guide détaillé complémentaire
+Créer ModeManager qui démarre les scènes/rounds; Quick Fight sélectionne combattant et bot; Training désactive ou réinitialise dégâts et permet repositionnement; Local Duel instancie deux fighters avec actions Input Map P1/P2. Définir écran de résultats et retour. Test: mode par mode, deux rounds, pause et retour menu.
+
+## Validation
+Tester ce système en isolation puis dans le match; vérifier signaux, transitions et réinitialisation; noter bugs.
