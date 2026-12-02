@@ -63,3 +63,9 @@ Ces compléments détaillent le contenu envisagé, l'ordre d'intégration, la pl
 - Arbres détaillés des scènes Godot : `00_GUIDE/SCHEMAS_SCENES.md`
 - Flux logique du combat : `00_GUIDE/SCHEMA_COMBAT.md`
 - Navigation entre écrans : `00_GUIDE/SCHEMA_NAVIGATION.md`
+
+## Export LibreOffice / Word (DOCX)
+Le dépôt contient maintenant un convertisseur automatique. Il transforme tous les fichiers Markdown de documentation (`.md`) en documents DOCX en conservant titres, listes, tableaux et blocs de code. Les fichiers sources de code (`.gd`), scènes, images et sons ne sont pas convertis en DOCX car ce ne sont pas des documents de traitement de texte.
+- Script : `tools/convert_markdown_to_docx.py`
+- Workflow : `.github/workflows/convert-docx.yml`
+- Après l'exécution du workflow GitHub Actions, récupérer l'artefact **STICKFURY-DOCX-LibreOffice** dans l'onglet Actions. L'archive contient un DOCX par fichier Markdown, avec les dossiers d'origine.
