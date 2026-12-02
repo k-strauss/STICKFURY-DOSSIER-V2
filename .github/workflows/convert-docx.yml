@@ -1,0 +1,29 @@
+name: Convertir les documents STICKFURY en DOCX
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.md'
+      - 'tools/convert_markdown_to_docx.py'
+      - '.github/workflows/convert-docx.yml'
+permissions:
+  contents: read
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python et python-docx
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx
+      - name: Convertir tous les Markdown en DOCX
+        run: python tools/convert_markdown_to_docx.py
+      - name: Publier l'archive DOCX
+        uses: actions/upload-artifact@v4
+        with:
+          name: STICKFURY-DOCX-LibreOffice
+          path: STICKFURY_DOCX_LIBREOFFICE.zip
+          retention-days: 90
