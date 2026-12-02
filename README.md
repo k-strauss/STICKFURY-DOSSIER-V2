@@ -18,3 +18,9 @@ Le dossier comprend les guides de conception, les 30 étapes de construction, le
 
 ## Export LibreOffice / Word (DOCX)
 Le convertisseur `tools/convert_markdown_to_docx.py` et le workflow `.github/workflows/convert-docx.yml` génèrent un fichier DOCX par document Markdown, en conservant les dossiers d'origine. Les fichiers de code GDScript, images et autres ressources restent dans leur format natif.
+
+
+## Audit et corrections techniques (2 décembre 2026)
+- Audit global : `00_GUIDE/AUDIT_ET_PLAN_FINALISATION.md`.
+- Les scripts de combattant, hitbox, attaques, bot, gestionnaire de match, sauvegarde, sélection, armes, XP et tournoi ont reçu une première passe de correction.
+- Le dépôt reste un dossier de conception et des prototypes : il ne contient pas encore un projet Godot assemblé avec `project.godot`, scènes jouables et assets finaux. Voir le rapport d'audit pour les vrais points restants.
